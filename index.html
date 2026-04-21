@@ -1,0 +1,146 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"/>
+    <link rel="icon" href="images/istanbul-hagia.jpg">
+    <script src="js/script.js"></script>
+    <title>Туристический гид по Стамбулу</title>
+</head>
+<body id="top">
+
+    <!-- Общая шапка и основная навигация сайта -->
+    <header>
+        <a class="site-logo" href="index.html" aria-label="Главная">TRAVEL ISTANBUL</a>
+        <nav class="navbar">
+            <a href="index.html">Главная</a>
+            <a href="pages/index.html">План поездки</a>
+            <a href="pages/о городе.html">О городе</a>
+            <a href="pages/достопримечательности.html">Места</a>
+            <a href="pages/контакты.html">Контакты</a>
+        </nav>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">&#8942;</button>
+    </header>
+
+    <main>
+        <!-- Главный экран с УТП сайта -->
+        <section id="index">
+            <div class="index-info">
+                <h1>Стамбул для туристов: готовый маршрут, советы и контакты</h1>
+                <p class="subtitle">
+                    Собрали всё необходимое для поездки: идеи маршрутов, важные места,
+                    бюджет, полезные сервисы и ответы на частые вопросы.
+                </p>
+                <div class="btn-group">
+                    <a href="pages/index.html" class="link-index">Начать планирование</a>
+                    <a href="pages/достопримечательности.html" class="link-outline">Смотреть места</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Внутренние ссылки (якоря) для быстрого перехода по разделам -->
+        <section class="quick-links">
+            <h2 class="section-title">Быстрый переход по разделам</h2>
+            <div class="anchor-nav">
+                <a href="#formats" class="anchor-link">Форматы отдыха</a>
+                <a href="#why" class="anchor-link">Почему Стамбул</a>
+                <a href="#reviews" class="anchor-link">Отзывы</a>
+                <a href="#top" class="anchor-link">Наверх</a>
+            </div>
+        </section>
+
+        <!-- Карточки с основными форматами туристического отдыха -->
+        <section id="formats">
+            <h2 class="section-title">Популярные форматы отдыха</h2>
+            <div class="city-grid">
+                <article class="city-card">
+                    <img src="images/istanbul-oldcity.jpg" alt="Исторический центр Стамбула">
+                    <div class="card-content">
+                        <h3>Исторический тур</h3>
+                        <p>Айя-София, Голубая мечеть, дворец Топкапы и прогулки по старому городу.</p>
+                    </div>
+                </article>
+
+                <article class="city-card">
+                    <img src="images/istanbul-bosphorus.jpg" alt="Босфор и набережные">
+                    <div class="card-content">
+                        <h3>Виды и круизы</h3>
+                        <p>Круиз по Босфору, панорамные точки, закаты и атмосферные набережные.</p>
+                    </div>
+                </article>
+
+                <article class="city-card">
+                    <img src="images/istanbul-food.jpg" alt="Турецкая уличная еда">
+                    <div class="card-content">
+                        <h3>Гастро-поездка</h3>
+                        <p>Локальные рынки, турецкая кухня, кофе, сладости и уличная еда.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Блок преимуществ и чек-листа -->
+        <section class="section-alt" id="why">
+            <h2 class="section-title">Почему туристы выбирают Стамбул</h2>
+            <div class="badge-grid">
+                <article class="info-card">
+                    <h3>2 континента</h3>
+                    <p>Европа и Азия в одном городе, между которыми легко перемещаться на паромах.</p>
+                </article>
+
+                <article class="info-card">
+                    <h3>365 дней впечатлений</h3>
+                    <p>Даже короткая поездка даёт насыщенную программу: история, еда и современный ритм.</p>
+                </article>
+
+                <article class="info-card">
+                    <h3>Удобная логистика</h3>
+                    <p>Метро, трамваи, автобусы и такси позволяют быстро добраться до главных локаций.</p>
+                </article>
+            </div>
+
+            <div class="checklist">
+                <h3>Чек-лист перед поездкой</h3>
+                <ul class="info-list">
+                    <li>Проверьте загранпаспорт и сроки действия документов.</li>
+                    <li>Подготовьте наличные TRY и банковскую карту для подстраховки.</li>
+                    <li>Скачайте офлайн-карту города и отметьте отель.</li>
+                    <li>Соберите удобную обувь для прогулок по брусчатке и подъёмам.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Отзывы и ссылка-якорь обратно в начало -->
+        <section id="reviews">
+            <h2 class="section-title">Отзывы туристов</h2>
+            <div class="testimonial-grid">
+                <article class="route-card">
+                    <h3>Анна, 4 дня</h3>
+                    <p>«Маршруты с сайта помогли увидеть главное и не тратить время на хаотичные перемещения.»</p>
+                </article>
+
+                <article class="route-card">
+                    <h3>Максим, 1 неделя</h3>
+                    <p>«Отдельно понравился блок с бюджетом: заранее понял, сколько закладывать на поездку.»</p>
+                </article>
+
+                <article class="route-card">
+                    <h3>Екатерина, 3 дня</h3>
+                    <p>«Полезные контакты и карта сильно выручили, когда нужно было быстро сориентироваться.»</p>
+                </article>
+            </div>
+
+            <div class="top-back">
+                <a href="#top" class="anchor-link">Вернуться наверх</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер с динамическим годом -->
+    <footer>
+        <span>Туристический гид по Стамбулу · <span class="footer-year">2026</span></span>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,202 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"/>
+    <link rel="icon" href="../images/istanbul-hagia.jpg">
+    <script src="../js/script.js"></script>
+    <title>План поездки в Стамбул</title>
+</head>
+<body id="page-top">
+
+    <!-- Универсальная шапка с единым навигационным меню -->
+    <header>
+        <a class="site-logo" href="../index.html" aria-label="Главная">TRAVEL ISTANBUL</a>
+        <nav class="navbar">
+            <a href="../index.html">Главная</a>
+            <a href="../pages/index.html">План поездки</a>
+            <a href="../pages/о городе.html">О городе</a>
+            <a href="../pages/достопримечательности.html">Места</a>
+            <a href="../pages/контакты.html">Контакты</a>
+        </nav>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">&#8942;</button>
+    </header>
+
+    <main>
+        <section class="more-info">
+            <!-- Вводный блок страницы -->
+            <div class="more-info-hero">
+                <h1>План поездки в Стамбул</h1>
+                <p>
+                    Эта страница поможет собрать практичный план и выбрать маршрут
+                    на нужное количество дней с готовыми идеями и полезными подсказками.
+                </p>
+                <p id="daily-tip" class="dynamic-tip">Совет дня загружается...</p>
+            </div>
+
+            <!-- Якорная навигация внутри страницы -->
+            <div class="anchor-nav">
+                <a href="#weather" class="anchor-link">Погода</a>
+                <a href="#routes" class="anchor-link">Маршруты</a>
+                <a href="#budget-table" class="anchor-link">Таблица расходов</a>
+                <a href="#media" class="anchor-link">Видео и аудио</a>
+                <a href="#page-top" class="anchor-link">Наверх</a>
+            </div>
+
+            <!-- Погодный виджет, данные приходят через JS -->
+            <div class="tools-grid" id="weather">
+                <article class="tool-card" id="weather-widget">
+                    <h2>Погода сегодня</h2>
+                    <p class="tool-muted">Район Султанахмет</p>
+                    <div class="tool-value" id="weather-main">Загрузка...</div>
+                    <p id="weather-details">Подгружаем температуру, ветер и погодные условия.</p>
+                </article>
+            </div>
+
+            <!-- Готовые маршруты по дням -->
+            <div class="info-block" id="routes">
+                <h2>Готовые маршруты</h2>
+                <div class="route-grid">
+                    <article class="route-card">
+                        <h3>Маршрут на 1 день</h3>
+                        <ul class="info-list">
+                            <li>Айя-София и Голубая мечеть.</li>
+                            <li>Дворец Топкапы и парк Гюльхане.</li>
+                            <li>Вечером Галатский мост и ужин с видом.</li>
+                        </ul>
+                    </article>
+
+                    <article class="route-card">
+                        <h3>Маршрут на 2 дня</h3>
+                        <ul class="info-list">
+                            <li>День 1: Султанахмет и исторический центр.</li>
+                            <li>День 2: Галата, Истикляль и Каракёй.</li>
+                            <li>Закатный круиз по Босфору.</li>
+                        </ul>
+                    </article>
+
+                    <article class="route-card">
+                        <h3>Маршрут на 3 дня</h3>
+                        <ul class="info-list">
+                            <li>Дни 1-2: ключевые места из маршрутов выше.</li>
+                            <li>День 3: Кадыкёй и район Мода.</li>
+                            <li>Финал: азиатская набережная и паром.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Обязательный элемент table по критериям -->
+            <div class="info-block" id="budget-table">
+                <h2>Таблица примерных расходов (TRY)</h2>
+                <div class="table-wrap">
+                    <table class="price-table">
+                        <thead>
+                            <tr>
+                                <th>Категория</th>
+                                <th>Эконом</th>
+                                <th>Комфорт</th>
+                                <th>Премиум</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Отель / ночь</td>
+                                <td>1400</td>
+                                <td>2400</td>
+                                <td>4200</td>
+                            </tr>
+                            <tr>
+                                <td>Еда / день</td>
+                                <td>600</td>
+                                <td>1100</td>
+                                <td>1800</td>
+                            </tr>
+                            <tr>
+                                <td>Транспорт / день</td>
+                                <td>180</td>
+                                <td>320</td>
+                                <td>700</td>
+                            </tr>
+                            <tr>
+                                <td>Экскурсии / день</td>
+                                <td>300</td>
+                                <td>700</td>
+                                <td>1500</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Тематический блок еды -->
+            <div class="info-block" id="food">
+                <h2>Что попробовать в Стамбуле</h2>
+                <div class="food-grid">
+                    <span>Симит</span>
+                    <span>Дёнер-кебаб</span>
+                    <span>Балык-экмек</span>
+                    <span>Менемен</span>
+                    <span>Пахлава</span>
+                    <span>Локум</span>
+                    <span>Турецкий чай</span>
+                    <span>Турецкий кофе</span>
+                </div>
+            </div>
+
+            <!-- Тематический блок фраз -->
+            <div class="info-block" id="phrases">
+                <h2>Полезные фразы</h2>
+                <div class="phrase-grid">
+                    <article class="phrase-card">
+                        <h3>Merhaba</h3>
+                        <p>мэрхаба</p>
+                        <strong>Здравствуйте</strong>
+                    </article>
+
+                    <article class="phrase-card">
+                        <h3>Teşekkür ederim</h3>
+                        <p>тешеккюр эдэрим</p>
+                        <strong>Спасибо</strong>
+                    </article>
+
+                    <article class="phrase-card">
+                        <h3>Ne kadar?</h3>
+                        <p>не кадар?</p>
+                        <strong>Сколько стоит?</strong>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Обязательные мультимедиа элементы: video + audio -->
+            <div class="info-block" id="media">
+                <h2>Видео и аудио о путешествии</h2>
+                <div class="media-grid">
+                    <div class="media-card">
+                        <h3>Видео: атмосфера города</h3>
+                        <video class="media-player" controls poster="../images/istanbul-hero.jpg">
+                            <source src="https://commons.wikimedia.org/wiki/Special:FilePath/Bosphorus%20Timelapse.webm" type="video/webm">
+                            Ваш браузер не поддерживает видео.
+                        </video>
+                    </div>
+                </div>
+                <p class="copyright-note">
+                    Использованы открытые медиа-материалы о Стамбуле с Wikimedia Commons (лицензии CC).
+                    Источник: <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.
+                </p>
+            </div>
+
+            <div class="top-back">
+                <a href="#page-top" class="anchor-link">Вернуться наверх</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер с автоматически обновляемым годом -->
+    <footer>
+        <span>Туристический гид по Стамбулу · <span class="footer-year">2026</span></span>
+    </footer>
+</body>
+</html>
